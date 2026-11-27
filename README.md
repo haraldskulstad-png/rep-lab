@@ -20,13 +20,13 @@ En mobiltilpasset treningslogg med seks økter, avkrysning, stoppeklokke, timeca
 
 ## Viktig om data
 
-Treningshistorikken er **ikke** lagret på GitHub. Den ligger lokalt i Safari/hjemskjermappen på enheten. Historikk deles ikke automatisk mellom ulike nettlesere, enheter, URL-adresser eller installasjoner. Ta regelmessig JSON-sikkerhetskopi under **Data**. Ved bytte fra tidligere HTML-fil er det ikke garantert at eksisterende data følger med; eksporter og importer ved behov.
+Treningshistorikken er **ikke** lagret på GitHub. Den ligger lokalt i Safari/hjemskjermappen på enheten. Historikk deles ikke automatisk mellom ulike nettlesere, enheter, URL-adresser eller installasjoner. Ta regelmessig JSON-sikkerhetskopi under **Data**. En app lagt til på Hjem-skjermen har egen lagring, atskilt fra Safari: installer først, og logg deretter bare i hjemskjermappen. Ved bytte fra tidligere HTML-fil er det ikke garantert at eksisterende data følger med; eksporter og importer ved behov.
 
 Appfilene er offentlige hvis du publiserer på GitHub Pages, men lokal treningshistorikk blir ikke automatisk publisert.
 
 ## Oppdateringer
 
-Bytt ut `index.html` og andre endrede filer. Hvis du endrer appfilene, oppdater `CACHE`-navnet øverst i `sw.js` slik at nye offline-filer hentes. Behold `KEY='replab.v1'` i appen om du vil videreføre eksisterende lokale logger.
+Bytt ut `index.html` og andre endrede filer. `index.html` hentes fra nettet først og oppdateres automatisk når du er online. Endrer du ikoner eller manifest, oppdater `CACHE`-navnet øverst i `sw.js` slik at de nye filene hentes. Behold `KEY='replab.v1'` i appen om du vil videreføre eksisterende lokale logger.
 
 ## Struktur
 

@@ -1,5 +1,5 @@
 // REP//LAB offline cache. Update CACHE on each release.
-const CACHE = 'replab-v2-2026-11-26';
+const CACHE = 'replab-v3-2026-11-27';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
